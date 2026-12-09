@@ -18,7 +18,7 @@ export default function ResearchPage() {
       <PageHero
         eyebrow="Research"
         title="Research"
-        description="[Introductory paragraph to be added.] This paragraph will describe the overall research programme of the Bailey Lab and how the three themes below connect."
+        backgroundImage="/images/research/research-header.jpg"
       />
 
       {/* On-page navigation between themes */}
