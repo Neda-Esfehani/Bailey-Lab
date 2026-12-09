@@ -20,10 +20,7 @@ export function ResearchCard({ theme }: { theme: ResearchTheme }) {
       </div>
 
       <div className="flex flex-1 flex-col p-7">
-        <p className="text-[0.7rem] font-semibold uppercase tracking-[0.14em] text-accent-600">
-          {theme.category}
-        </p>
-        <h3 className="mt-3 text-xl font-semibold leading-snug tracking-[-0.01em]">
+        <h3 className="text-xl font-semibold leading-snug tracking-[-0.01em]">
           <Link
             href={`/research#${theme.id}`}
             className="before:absolute before:inset-0 before:content-['']"
