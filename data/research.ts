@@ -33,9 +33,9 @@ export const researchThemes: ResearchTheme[] = [
     title: 'Cancer Genomics',
     category: 'Research theme 01',
     description:
-      'We sequence tumours from patients with oesophageal and gastric cancer to find the somatic alterations that drive metastasis and resistance to chemotherapy.',
+      'We sequence tumours from patients with esophageal and gastric cancer to find the somatic alterations that drive metastasis and resistance to chemotherapy.',
     longDescription: [
-      'Cancers of the oesophagus and stomach are often diagnosed late and frequently spread to the peritoneum, where treatment options are limited. Working with the Thoracic and Upper GI Surgery team at the McGill University Health Centre, the lab profiles matched tumour and normal samples from patients to map the somatic mutations, copy-number changes and structural rearrangements present in each tumour.',
+      'Cancers of the esophagus and stomach are often diagnosed late and frequently spread to the peritoneum, where treatment options are limited. Working with the Thoracic and Upper GI Surgery team at the McGill University Health Centre, the lab profiles matched tumour and normal samples from patients to map the somatic mutations, copy-number changes and structural rearrangements present in each tumour.',
       'A central question is which of these alterations actually change how the cancer behaves. We focus on alterations that may promote peritoneal metastasis, and on gene amplifications and extrachromosomal DNA (ecDNA), which can let tumours rapidly increase the dose of oncogenes and adapt under chemotherapy. The goal is to turn these findings into biomarkers and therapeutic targets for patients.',
     ],
     highlights: [

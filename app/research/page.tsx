@@ -109,7 +109,7 @@ export default function ResearchPage() {
       <CTASection
         eyebrow="Collaborate"
         title="Interested in working with us?"
-        description="[Short collaboration message to be added.] The lab welcomes collaborations across the RI-MUHC, McGill University and beyond."
+        description="The lab welcomes collaborations across the RI-MUHC, McGill University and beyond."
         actions={[
           { label: 'Contact Us', href: '/contact' },
           { label: 'View Opportunities', href: '/join', variant: 'secondary' },

@@ -64,13 +64,13 @@ export const people: Person[] = [
     role: 'Principal Investigator',
     group: 'pi',
     photo: '/images/people/sven.jpg',
-    bio: '[Member biography to be added.] This section will hold a short biography of the Principal Investigator, including training background, current appointments at the RI-MUHC and McGill University, and the overall direction of the lab.',
+    bio: 'Dr. Swneke Bailey is an Assistant Professor in the Department of Surgery at McGill University and a Scientist in the Cancer Research Program at the Research Institute of the McGill University Health Centre. He received his BSc from McMaster University and his PhD in Human Genetics from McGill University, then completed postdoctoral training in genomics at the Princess Margaret Cancer Centre and the Hospital for Sick Children in Toronto, supported by a CIHR Postdoctoral Fellowship. His lab combines genomics, epigenomics and bioinformatics to understand how noncoding alterations reshape gene regulation in esophageal and gastric cancer.',
     interests: [
       'Cancer Epigenetics',
       'Bioinformatics',
       'Surgical Oncology',
     ],
-    email: 'mailto:[swneke.bailey@mcgill.ca]',
+    email: 'mailto:swneke.bailey@mcgill.ca',
     scholar: 'https://scholar.google.com/citations?hl=en&user=2lMTdfsAAAAJ&view_op=list_works&sortby=pubdate',
     linkedin: 'https://www.linkedin.com/in/swneke-bailey-b31b53145/',
   },
@@ -81,7 +81,6 @@ export const people: Person[] = [
     role: 'Postdoctoral Fellow',
     group: 'postdoc',
     photo: '/images/people/gerry.jpg',
-    bio: '[Member biography]',
     interests: ['[Interest]'],
   },
 
@@ -91,7 +90,6 @@ export const people: Person[] = [
     role: 'PhD Candidate',
     group: 'graduate',
     photo: '/images/people/aki.jpg',
-    bio: '[Member biography]',
     interests: [
     'Bioinformatics', 
     'Noncoding variation'
@@ -125,7 +123,6 @@ export const people: Person[] = [
     role: 'PhD Student',
     group: 'graduate',
     photo: '/images/people/neda.jpg',
-    bio: '[Member biography]',
     tenure: '2026 - Present',
     interests: ['Bioinformatics',
                'Cancer Genomics & Epigenomics',
@@ -139,8 +136,11 @@ export const people: Person[] = [
     group: 'graduate',
     tenure: '2024 - Present',
     photo: '/images/people/yufeng.png',
-    bio: '[Member biography]',
-    interests: ['XXXX'],
+    bio: "I am a PhD student in Experimental Surgery at McGill University. I received my medical degree and Master's degree and completed surgical residency training in China. My research focuses on the epigenetic regulation of aggressive and metastatic prostate cancer development. Outside the lab, I enjoy hiking, road trips, and everything outdoors!",
+    interests: ['Prostate Cancer', 'Epigenetics', 'Treatment Resistance', 'Bioinformatics'],
+    email: 'mailto:yufeng.gu@mail.mcgill.ca',
+    linkedin: 'https://ca.linkedin.com/in/yufeng-gu-966a18328',
+    scholar: 'https://scholar.google.com/citations?user=SlvrblYAAAAJ&hl=en',
 
   },
 
