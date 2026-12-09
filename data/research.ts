@@ -3,9 +3,8 @@
  *
  * Rendered on the homepage (short form) and the /research page (long form).
  *
- * ⚠️ PLACEHOLDER CONTENT — no scientific findings have been invented.
- * Replace the description, longDescription and highlights fields with
- * lab-approved text.
+ * Draft text based on the lab's published work and stated research aims.
+ * Please have Dr. Bailey review the wording before it goes live.
  */
 
 export type ResearchTheme = {
@@ -36,17 +35,19 @@ export const researchThemes: ResearchTheme[] = [
     title: 'Cancer Genomics',
     category: 'Research theme 01',
     description:
-      '[Short description of the lab’s cancer genomics work to be added.] Placeholder text describing the genomic alterations and patient cohorts studied by the lab.',
+      'We sequence tumours from patients with oesophageal and gastric cancer to find the somatic alterations that drive metastasis and resistance to chemotherapy.',
     longDescription: [
-      '[Research description to be added.] This paragraph will introduce the lab’s cancer genomics programme — the biological questions being asked, the tumour types studied and the types of genomic data generated or analysed.',
-      '[Additional context to be added.] A second paragraph can describe collaborations, patient cohorts and the translational goals of this research theme.',
+      'Cancers of the oesophagus and stomach are often diagnosed late and frequently spread to the peritoneum, where treatment options are limited. Working with the Thoracic and Upper GI Surgery team at the McGill University Health Centre, the lab profiles matched tumour and normal samples from patients to map the somatic mutations, copy-number changes and structural rearrangements present in each tumour.',
+      'A central question is which of these alterations actually change how the cancer behaves. We focus on alterations that may promote peritoneal metastasis, and on gene amplifications and extrachromosomal DNA (ecDNA), which can let tumours rapidly increase the dose of oncogenes and adapt under chemotherapy. The goal is to turn these findings into biomarkers and therapeutic targets for patients.',
     ],
     highlights: [
-      '[Approach or research question 1]',
-      '[Approach or research question 2]',
-      '[Approach or research question 3]',
+      'Identifying somatic mutations that promote peritoneal metastasis',
+      'Gene amplifications and ecDNA in chemoresistance',
+      'Whole-genome and targeted sequencing of patient-matched tumour and normal samples',
     ],
-    imageAlt: 'Placeholder scientific image for the Cancer Genomics research theme',
+    image: '/images/research/cancer-genomics.jpg',
+    imageAlt:
+      'Circular genome plot of a tumour showing chromosomes, somatic mutation density, copy-number gains and losses, and structural rearrangements',
     featured: true,
   },
   {
@@ -54,34 +55,38 @@ export const researchThemes: ResearchTheme[] = [
     title: 'Epigenomics & Gene Regulation',
     category: 'Research theme 02',
     description:
-      '[Short description of the lab’s epigenomics work to be added.] Placeholder text describing chromatin, enhancer and transcriptional regulation interests.',
+      'Most cancer-associated variants fall outside genes. We study how inherited and somatic variants in enhancers and promoters rewire chromatin and gene expression in cancer.',
     longDescription: [
-      '[Research description to be added.] This paragraph will describe how the lab studies chromatin state, regulatory elements and transcriptional programmes in cancer.',
-      '[Additional context to be added.] A second paragraph can outline the experimental and sequencing approaches used within this theme.',
+      'Only a small fraction of the genome codes for protein; the rest includes enhancers and promoters that control when and where genes are switched on. Dr. Bailey’s earlier work showed that noncoding somatic and inherited variants can converge on the same regulatory region to drive oncogene expression, and that the transcription factor ZNF143 helps anchor chromatin loops at gene promoters.',
+      'The lab now applies these ideas to gastroesophageal cancer. Using H3K27ac HiChIP, we map active enhancers, promoters and the three-dimensional contacts between them, which recently pinpointed a promoter variant of UXS1 that contributes to inherited gastroesophageal cancer risk. We pair this with massively parallel reporter assays (STARR-seq) built from patient tumour chromatin to measure which variant enhancers change regulatory activity, and how variant enhancer loci contribute to metastasis and chemoresistance.',
     ],
     highlights: [
-      '[Approach or research question 1]',
-      '[Approach or research question 2]',
-      '[Approach or research question 3]',
+      'Mapping enhancer–promoter contacts with H3K27ac HiChIP',
+      'Measuring allele-specific enhancer activity with STARR-seq',
+      'Variant enhancer loci in metastasis and chemoresistance',
     ],
-    imageAlt: 'Placeholder scientific image for the Epigenomics & Gene Regulation research theme',
+    image: '/images/research/epigenomics-gene-regulation.jpg',
+    imageAlt:
+      'Genome browser view of a chromatin region with a Hi-C contact map, CTCF, ATAC and histone-mark tracks, DNA methylation, genes and enhancer–promoter contacts',
   },
   {
     id: 'computational-cancer-biology',
     title: 'Computational Cancer Biology',
     category: 'Research theme 03',
     description:
-      '[Short description of the lab’s computational work to be added.] Placeholder text describing method development, modelling and integrative analysis.',
+      'We build computational methods to interpret noncoding alterations and integrate genomic, epigenomic and clinical data from patient tumours.',
     longDescription: [
-      '[Research description to be added.] This paragraph will describe the computational methods, statistical models and software developed and applied in the lab.',
-      '[Additional context to be added.] A second paragraph can describe data integration across modalities and open-source tools released by the lab.',
+      'Linking a noncoding variant to the gene it controls is a hard computational problem. Dr. Bailey co-developed C3D, a tool that predicts three-dimensional interactions between regulatory elements from chromatin accessibility data, and the lab continues to develop bioinformatic approaches for prioritising the noncoding alterations most likely to matter in cancer.',
+      'Current work integrates whole-genome sequencing, chromatin conformation (HiChIP), reporter-assay activity and gene expression to connect variants to their target genes and rank candidates for functional follow-up. We also study mutational signatures and tumour evolution across primary tumours and metastases, so that the molecular picture of each cancer can be related back to how patients respond to treatment.',
     ],
     highlights: [
-      '[Approach or research question 1]',
-      '[Approach or research question 2]',
-      '[Approach or research question 3]',
+      'Linking noncoding variants to target genes through 3D chromatin contacts',
+      'Integrative analysis of sequencing, chromatin and expression data',
+      'Mutational signatures and tumour evolution in primary and metastatic disease',
     ],
-    imageAlt: 'Placeholder scientific image for the Computational Cancer Biology research theme',
+    image: '/images/research/computational-cancer-biology.jpg',
+    imageAlt:
+      'Single-cell clustering of tumour cells above a fish plot of clonal evolution through treatment and relapse',
   },
 ];
 
