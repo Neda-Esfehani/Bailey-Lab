@@ -3,8 +3,6 @@
  *
  * Rendered on the homepage (short form) and the /research page (long form).
  *
- * Draft text based on the lab's published work and stated research aims.
- * Please have Dr. Bailey review the wording before it goes live.
  */
 
 export type ResearchTheme = {
@@ -58,11 +56,11 @@ export const researchThemes: ResearchTheme[] = [
       'Most cancer-associated variants fall outside genes. We study how inherited and somatic variants in enhancers and promoters rewire chromatin and gene expression in cancer.',
     longDescription: [
       'Only a small fraction of the genome codes for protein; the rest includes enhancers and promoters that control when and where genes are switched on. Dr. Bailey’s earlier work showed that noncoding somatic and inherited variants can converge on the same regulatory region to drive oncogene expression, and that the transcription factor ZNF143 helps anchor chromatin loops at gene promoters.',
-      'The lab now applies these ideas to gastroesophageal cancer. Using H3K27ac HiChIP, we map active enhancers, promoters and the three-dimensional contacts between them, which recently pinpointed a promoter variant of UXS1 that contributes to inherited gastroesophageal cancer risk. We pair this with massively parallel reporter assays (STARR-seq) built from patient tumour chromatin to measure which variant enhancers change regulatory activity, and how variant enhancer loci contribute to metastasis and chemoresistance.',
+      'The lab now applies these ideas to gastroesophageal cancer. Using H3K27ac HiChIP, we map active enhancers, promoters and the three-dimensional contacts between them, which recently pinpointed a promoter variant of UXS1 that contributes to inherited gastroesophageal cancer risk. We are now investigating how variant enhancer loci contribute to metastasis and chemoresistance.',
     ],
     highlights: [
       'Mapping enhancer–promoter contacts with H3K27ac HiChIP',
-      'Measuring allele-specific enhancer activity with STARR-seq',
+      'Linking risk variants to the genes they regulate',
       'Variant enhancer loci in metastasis and chemoresistance',
     ],
     image: '/images/research/epigenomics-gene-regulation.jpg',
@@ -77,7 +75,7 @@ export const researchThemes: ResearchTheme[] = [
       'We build computational methods to interpret noncoding alterations and integrate genomic, epigenomic and clinical data from patient tumours.',
     longDescription: [
       'Linking a noncoding variant to the gene it controls is a hard computational problem. Dr. Bailey co-developed C3D, a tool that predicts three-dimensional interactions between regulatory elements from chromatin accessibility data, and the lab continues to develop bioinformatic approaches for prioritising the noncoding alterations most likely to matter in cancer.',
-      'Current work integrates whole-genome sequencing, chromatin conformation (HiChIP), reporter-assay activity and gene expression to connect variants to their target genes and rank candidates for functional follow-up. We also study mutational signatures and tumour evolution across primary tumours and metastases, so that the molecular picture of each cancer can be related back to how patients respond to treatment.',
+      'Current work integrates whole-genome sequencing, chromatin conformation (HiChIP) and gene expression to connect variants to their target genes and rank candidates for functional follow-up. We also study mutational signatures and tumour evolution across primary tumours and metastases, so that the molecular picture of each cancer can be related back to how patients respond to treatment.',
     ],
     highlights: [
       'Linking noncoding variants to target genes through 3D chromatin contacts',
