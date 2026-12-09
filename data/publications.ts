@@ -26,11 +26,20 @@ export type Publication = {
   /** Optional note, e.g. 'Preprint', 'Co-first authors'. */
   note?: string;
   featured?: boolean;
+  /** Small picture shown in front of the paper on the Publications page (path in /public). */
+  image?: string;
+  /**
+   * Set when `image` is a figure from the paper itself: the credit line shown under it,
+   * e.g. 'Figure 1, CC BY 4.0'. Only use figures from papers whose licence allows reuse.
+   * Leave unset for the lab's own illustrative artwork.
+   */
+  imageCredit?: string;
 };
 
 export const publications: Publication[] = [
   {
     id: 'pub-2026-tf-footprints',
+    image: '/images/publications/pub-2026-tf-footprints.jpg',
     title:
       'In the footsteps of transcription factors: interpreting non-coding variation for disease diagnosis and patient stratification',
     authors:
@@ -44,6 +53,7 @@ export const publications: Publication[] = [
   },
   {
     id: 'pub-2026-histrader',
+    image: '/images/publications/pub-2026-histrader.jpg',
     title:
       'HisTrader identifies nucleosome-free regions within ChIP-based profiling of histone post-translational modifications',
     authors:
@@ -87,6 +97,7 @@ export const publications: Publication[] = [
   },
   {
     id: 'pub-2020-klf5-looping',
+    image: '/images/publications/pub-2020-klf5-looping.jpg',
     title: 'Chromatin Looping Shapes KLF5-Dependent Transcriptional Programs in Human Epithelial Cancers',
     authors: 'Liu Y, Guo B, Aguilera-Jimenez E, Chu VS, Zhou J, … Choi PS, **Bailey SD**, Zhang X',
     journal: 'Cancer Research',
@@ -96,6 +107,7 @@ export const publications: Publication[] = [
   },
   {
     id: 'pub-2016-esr1',
+    image: '/images/publications/pub-2016-esr1.jpg',
     title:
       'Noncoding somatic and inherited single-nucleotide variants converge to promote ESR1 expression in breast cancer',
     authors: '**Bailey SD**, Desai K, Kron KJ, Mazrooei P, Sinnott-Armstrong NA, … Sallari RC, Lupien M',
@@ -106,6 +118,7 @@ export const publications: Publication[] = [
   },
   {
     id: 'pub-2015-znf143',
+    image: '/images/publications/pub-2015-znf143.jpg',
     title: 'ZNF143 provides sequence specificity to secure chromatin interactions at gene promoters',
     authors: '**Bailey SD**, Zhang X, Desai K, Aid M, Corradin O, … Haibe-Kains B, Lupien M',
     journal: 'Nature Communications',
@@ -115,6 +128,7 @@ export const publications: Publication[] = [
   },
   {
     id: 'pub-2015-abc',
+    image: '/images/publications/pub-2015-abc.jpg',
     title:
       'ABC: a tool to identify SNVs causing allele-specific transcription factor binding from ChIP-Seq experiments',
     authors: '**Bailey SD**, Virtanen C, Haibe-Kains B, Lupien M',
