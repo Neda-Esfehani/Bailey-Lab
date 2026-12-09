@@ -1,8 +1,10 @@
 /**
  * Publications.
  *
- * ⚠️ PLACEHOLDER PUBLICATIONS — none of these are real papers.
- * Replace every entry before publishing.
+ * Selected papers on which Dr. Swneke D. Bailey is first, last or second-to-last
+ * author, chosen for relevance to the lab's current research (cancer genomics,
+ * epigenomics and gene regulation). Author lists and DOIs are taken from PubMed.
+ * Lab members are wrapped in ** ** so they render in bold.
  *
  * To add a paper, append an object to `publications`. Order does not matter:
  * `publicationsByYear()` groups and sorts them for the /publications page.
@@ -28,9 +30,36 @@ export type Publication = {
 
 export const publications: Publication[] = [
   {
+    id: 'pub-2026-tf-footprints',
+    title:
+      'In the footsteps of transcription factors: interpreting non-coding variation for disease diagnosis and patient stratification',
+    authors:
+      '**Gnanapragasam A**, **White KH**, Jawhar W, **Kirbizakis E**, Garzia L, **Bailey SD**',
+    journal: 'Epigenomics',
+    year: 2026,
+    doi: '10.1080/17501911.2026.2771696',
+    pubmedUrl: 'https://pubmed.ncbi.nlm.nih.gov/43109167/',
+    note: 'Review',
+    featured: true,
+  },
+  {
+    id: 'pub-2026-histrader',
+    title:
+      'HisTrader identifies nucleosome-free regions within ChIP-based profiling of histone post-translational modifications',
+    authors:
+      '**Kirbizakis E**, **Yan Y**, **Gnanapragasam A**, **Cavalcante de Moura J**, Zhang X, **Bailey SD**',
+    journal: 'Cell Reports Methods',
+    year: 2026,
+    doi: '10.1016/j.crmeth.2026.101607',
+    pubmedUrl: 'https://pubmed.ncbi.nlm.nih.gov/42759522/',
+    featured: true,
+  },
+  {
     id: 'pub-2024-uxs1',
-    title: 'HiChIP-Based Epigenomic Footprinting Identifies a Promoter Variant of UXS1 That Confers Genetic Susceptibility to Gastroesophageal Cancer',
-    authors: 'Gnanapragasam A, Kirbizakis E, Li A, ... **Bailey SD**, et al.',
+    title:
+      'HiChIP-Based Epigenomic Footprinting Identifies a Promoter Variant of UXS1 That Confers Genetic Susceptibility to Gastroesophageal Cancer',
+    authors:
+      '**Gnanapragasam A**, **Kirbizakis E**, **Li A**, **White KH**, Mortenson KL, **Cavalcante de Moura J**, Jawhar W, **Yan Y**, … Ferri L, Zhang X, **Bailey SD**',
     journal: 'Cancer Research',
     year: 2024,
     doi: '10.1158/0008-5472.CAN-23-2397',
@@ -40,22 +69,59 @@ export const publications: Publication[] = [
   {
     id: 'pub-2024-enhancer-duplications',
     title: 'Chromatin interaction maps identify oncogenic targets of enhancer duplications in cancer',
-    authors: 'Song Y, Li F, Wang S, ... **Bailey SD**, Zhang X',
+    authors: 'Song Y, Li F, Wang S, Wang Y, Lai C, Chen L, Jiang N, Li J, Chen X, **Bailey SD**, Zhang X',
     journal: 'Genome Research',
     year: 2024,
     doi: '10.1101/gr.278418.123',
     pubmedUrl: 'https://pubmed.ncbi.nlm.nih.gov/39424324/',
-    featured: true,
   },
   {
-    id: 'pub-2024-enhancer-hijacking',
-    title: '3D genomic analysis reveals novel enhancer-hijacking caused by complex structural alterations that drive oncogene overexpression',
-    authors: 'Mortenson KL, Dawes C, Wilson ER, ... **Bailey SD**, et al.',
+    id: 'pub-2021-sox2-enhancer',
+    title:
+      'A predominant enhancer co-amplified with the SOX2 oncogene is necessary and sufficient for its expression in squamous cancer',
+    authors: 'Liu Y, Wu Z, Zhou J, Ramadurai DKA, Mortenson KL, … Bass AJ, **Bailey SD**, Zhang X',
     journal: 'Nature Communications',
-    year: 2024,
-    doi: '10.1038/s41467-024-50387-w',
-    pubmedUrl: 'https://pubmed.ncbi.nlm.nih.gov/39033128/',
-    featured: true,
+    year: 2021,
+    doi: '10.1038/s41467-021-27055-4',
+    pubmedUrl: 'https://pubmed.ncbi.nlm.nih.gov/34880227/',
+  },
+  {
+    id: 'pub-2020-klf5-looping',
+    title: 'Chromatin Looping Shapes KLF5-Dependent Transcriptional Programs in Human Epithelial Cancers',
+    authors: 'Liu Y, Guo B, Aguilera-Jimenez E, Chu VS, Zhou J, … Choi PS, **Bailey SD**, Zhang X',
+    journal: 'Cancer Research',
+    year: 2020,
+    doi: '10.1158/0008-5472.CAN-20-1287',
+    pubmedUrl: 'https://pubmed.ncbi.nlm.nih.gov/33115806/',
+  },
+  {
+    id: 'pub-2016-esr1',
+    title:
+      'Noncoding somatic and inherited single-nucleotide variants converge to promote ESR1 expression in breast cancer',
+    authors: '**Bailey SD**, Desai K, Kron KJ, Mazrooei P, Sinnott-Armstrong NA, … Sallari RC, Lupien M',
+    journal: 'Nature Genetics',
+    year: 2016,
+    doi: '10.1038/ng.3650',
+    pubmedUrl: 'https://pubmed.ncbi.nlm.nih.gov/27571262/',
+  },
+  {
+    id: 'pub-2015-znf143',
+    title: 'ZNF143 provides sequence specificity to secure chromatin interactions at gene promoters',
+    authors: '**Bailey SD**, Zhang X, Desai K, Aid M, Corradin O, … Haibe-Kains B, Lupien M',
+    journal: 'Nature Communications',
+    year: 2015,
+    doi: '10.1038/ncomms7186',
+    pubmedUrl: 'https://pubmed.ncbi.nlm.nih.gov/25645053/',
+  },
+  {
+    id: 'pub-2015-abc',
+    title:
+      'ABC: a tool to identify SNVs causing allele-specific transcription factor binding from ChIP-Seq experiments',
+    authors: '**Bailey SD**, Virtanen C, Haibe-Kains B, Lupien M',
+    journal: 'Bioinformatics',
+    year: 2015,
+    doi: '10.1093/bioinformatics/btv321',
+    pubmedUrl: 'https://pubmed.ncbi.nlm.nih.gov/25995231/',
   },
 ];
 

@@ -18,6 +18,7 @@
 
   body {
     @apply bg-paper text-ink font-sans antialiased;
+    color-scheme: dark;
     text-rendering: optimizeLegibility;
   }
 
@@ -49,9 +50,9 @@
   .hero-shell {
     isolation: isolate;
     background:
-      radial-gradient(circle at 78% 18%, rgba(23, 123, 129, 0.13), transparent 28rem),
-      radial-gradient(circle at 18% 92%, rgba(123, 187, 189, 0.14), transparent 24rem),
-       #ffffff;
+      radial-gradient(circle at 78% 18%, rgba(46, 196, 182, 0.14), transparent 28rem),
+      radial-gradient(circle at 18% 92%, rgba(46, 196, 182, 0.08), transparent 24rem),
+      #0A1424;
   }
 
   .hero-shell::after {
@@ -61,7 +62,7 @@
     pointer-events: none;
     content: '';
     opacity: 0.42;
-    background-image: linear-gradient(115deg, transparent 0 47%, rgba(15, 97, 105, 0.08) 47.2% 47.4%, transparent 47.6% 100%);
+    background-image: linear-gradient(115deg, transparent 0 47%, rgba(46, 196, 182, 0.10) 47.2% 47.4%, transparent 47.6% 100%);
     background-size: 22rem 22rem;
     animation: hero-drift 18s linear infinite;
   }
@@ -73,8 +74,8 @@
     pointer-events: none;
     opacity: 0.8;
     background-image:
-      linear-gradient(32deg, transparent 49.7%, rgba(15, 97, 105, 0.14) 50%, transparent 50.3%),
-      linear-gradient(148deg, transparent 49.7%, rgba(15, 97, 105, 0.11) 50%, transparent 50.3%);
+      linear-gradient(32deg, transparent 49.7%, rgba(46, 196, 182, 0.16) 50%, transparent 50.3%),
+      linear-gradient(148deg, transparent 49.7%, rgba(46, 196, 182, 0.12) 50%, transparent 50.3%);
     background-position: 72% 34%, 84% 68%;
     background-size: 15rem 15rem, 19rem 19rem;
     animation: hero-drift 24s ease-in-out infinite alternate;
@@ -84,10 +85,10 @@
     position: absolute;
     width: 0.55rem;
     height: 0.55rem;
-    border: 2px solid rgba(15, 97, 105, 0.55);
+    border: 2px solid rgba(46, 196, 182, 0.7);
     border-radius: 999px;
-    background:  #ffffff;
-    box-shadow: 0 0 0 0.4rem rgba(15, 97, 105, 0.08);
+    background: #0A1424;
+    box-shadow: 0 0 0 0.4rem rgba(46, 196, 182, 0.10), 0 0 18px rgba(46, 196, 182, 0.35);
     animation: hero-pulse 4s ease-in-out infinite;
   }
 

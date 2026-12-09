@@ -13,9 +13,9 @@ export function ResearchCard({ theme }: { theme: ResearchTheme }) {
         <Placeholder
           src={theme.image}
           alt={theme.imageAlt}
-          ratio="wide"
+          ratio="photo"
           rounded={false}
-          className="transition-transform duration-500 ease-subtle group-hover:scale-[1.03]"
+         
         />
       </div>
 

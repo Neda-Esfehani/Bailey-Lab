@@ -32,7 +32,7 @@ export function Navbar() {
   return (
     <header
       className={`sticky top-0 z-50 bg-paper/90 backdrop-blur-md transition-shadow duration-300 ${
-        scrolled ? 'border-b border-line shadow-[0_1px_12px_rgba(22,25,29,0.05)]' : 'border-b border-transparent'
+        scrolled ? 'border-b border-line shadow-[0_1px_12px_rgba(0,0,0,0.4)]' : 'border-b border-transparent'
       }`}
     >
       <nav aria-label="Primary" className="container-page">
@@ -66,7 +66,7 @@ export function Navbar() {
           <div className="flex items-center gap-3">
             <Link
               href={contactNavItem.href}
-              className="hidden rounded-full bg-accent-600 px-5 py-2.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-accent-700 lg:inline-flex"
+              className="hidden rounded-full bg-accent-600 px-5 py-2.5 text-sm font-semibold text-abyss transition-colors duration-200 hover:bg-accent-700 lg:inline-flex"
             >
               {contactNavItem.label}
             </Link>

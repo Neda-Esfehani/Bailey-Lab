@@ -34,13 +34,13 @@ function FundingLogo({
 
 export function Footer() {
   return (
-    <footer className="relative overflow-hidden border-t border-line bg-ink">
+    <footer className="relative overflow-hidden border-t border-line bg-abyss">
       <div
         aria-hidden="true"
         className="absolute inset-0 bg-cover bg-center"
         style={{ backgroundImage: `url(${withBasePath('/logos/morbius.png')})` }}
       />
-      <div aria-hidden="true" className="absolute inset-0 bg-ink/85" />
+      <div aria-hidden="true" className="absolute inset-0 bg-abyss/80" />
       <div className="container-page relative z-10 py-16 lg:py-20">
         <div className="grid gap-12 lg:grid-cols-12">
           {/* Identity + address */}
@@ -67,7 +67,7 @@ export function Footer() {
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-sm text-ink-soft transition-colors duration-200 hover:text-accent-200"
+                    className="text-sm text-ink-soft transition-colors duration-200 hover:text-accent-700"
                   >
                     {item.label}
                   </Link>
@@ -103,7 +103,7 @@ export function Footer() {
         <section className="mt-14 border-t border-white/20 pt-10" aria-labelledby="funding-heading">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-accent-200">Support & partnerships</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-accent-600">Support & partnerships</p>
               <h2 id="funding-heading" className="mt-2 text-lg font-semibold text-white">
                 Research made possible by our funders and institutions
               </h2>

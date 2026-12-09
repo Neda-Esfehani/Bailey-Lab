@@ -24,9 +24,6 @@ export default function HomePage() {
         eyebrow={`${site.institution.instituteShort} · ${site.institution.university}`}
         title={site.name}
         tagline={site.tagline}
-        image="/images/people/BaileyLab-hero.jpg"
-        imageAlt="Members of the Bailey Lab at the ASHG 2026 Annual Meeting in Montréal"
-        imageRatio="wide"
         description="Dr. Swneke Bailey’s lab combines genomics, epigenomics and bioinformatics to uncover how regulatory changes drive esophageal cancer, metastasis and treatment resistance."
         actions={[
           { label: 'Explore Our Research', href: '/research' },
@@ -47,12 +44,6 @@ export default function HomePage() {
           <div className="lg:col-span-7">
             <p className="max-w-prose text-lg leading-relaxed text-ink-soft">
               The Bailey Lab studies how somatic alterations reshape gene regulation in cancer. By connecting high-throughput genomics with computational analysis and clinically grounded questions, the lab seeks mechanisms that can improve the survival of patients with cancers of the stomach and esophagus.
-            </p>
-            <p className="mt-5 max-w-prose text-base leading-relaxed text-ink-muted">
-              [Additional context to be added.] A second paragraph can describe
-              collaborations across the {site.institution.instituteShort} and{' '}
-              {site.institution.university}, training philosophy, and the lab&apos;s
-              commitment to open, reproducible science.
             </p>
             <div className="mt-8">
               <ArrowLink href="/research">Learn more about our research</ArrowLink>
@@ -83,7 +74,7 @@ export default function HomePage() {
             <Placeholder
               src={featuredTheme.image}
               alt={featuredTheme.imageAlt}
-              ratio="wide"
+              ratio="photo"
               className="shadow-card"
             />
           </div>

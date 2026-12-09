@@ -15,32 +15,38 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Page backgrounds
-        paper: '#FFFFFF',
-        canvas: '#F7F7F5', // off-white section background
-        // Typography — dark charcoal, not pure black
+        // Page backgrounds — dark navy, paired with the teal of the Morbius artwork.
+        paper: '#0A1424', // main page background
+        canvas: '#0F1C30', // alternating section background (slightly lighter navy)
+        abyss: '#04080F', // deepest navy-black: footer, CTA band, image overlays
+        // Typography — light on dark
         ink: {
-          DEFAULT: '#16191D',
-          soft: '#3F464E',
-          muted: '#69717B',
-          faint: '#9AA1AA',
+          DEFAULT: '#EEF3F8',
+          soft: '#C3CEDB',
+          muted: '#94A3B6',
+          faint: '#64748A',
         },
         line: {
-          DEFAULT: '#E5E5E1',
-          strong: '#D3D3CE',
+          DEFAULT: '#1D2D45',
+          strong: '#2B4060',
         },
-        // Single restrained scientific accent (deep teal)
+        /*
+         * Teal accent taken from the Morbius artwork.
+         * NOTE: this scale runs dark → bright (50 is a deep tint for backgrounds,
+         * 600+ are bright enough for text on navy), so the existing class names
+         * (text-accent-600/700, decoration-accent-200, …) keep working on the dark theme.
+         */
         accent: {
-          50: '#EFF7F7',
-          100: '#D6EBEB',
-          200: '#AED7D8',
-          300: '#7BBBBD',
-          400: '#42979B',
-          500: '#177B81',
-          600: '#0F6169', // primary — 5.9:1 on white
-          700: '#0C4D54',
-          800: '#0A3D43',
-          900: '#082F34',
+          50: '#062320',
+          100: '#0A302D',
+          200: '#0F4643',
+          300: '#14615C',
+          400: '#1A8178',
+          500: '#22A399',
+          600: '#2EC4B6', // primary — buttons, links, eyebrows
+          700: '#5CD6CA',
+          800: '#8FE4DB',
+          900: '#C6F3EE',
         },
       },
       fontFamily: {
@@ -55,8 +61,8 @@ const config: Config = {
         card: '0.75rem',
       },
       boxShadow: {
-        card: '0 1px 2px rgba(22, 25, 29, 0.04), 0 8px 24px -12px rgba(22, 25, 29, 0.12)',
-        'card-hover': '0 2px 4px rgba(22, 25, 29, 0.05), 0 16px 40px -16px rgba(22, 25, 29, 0.20)',
+        card: '0 1px 2px rgba(0, 0, 0, 0.25), 0 8px 24px -12px rgba(0, 0, 0, 0.55)',
+        'card-hover': '0 2px 4px rgba(0, 0, 0, 0.3), 0 16px 40px -16px rgba(46, 196, 182, 0.25)',
       },
       transitionTimingFunction: {
         subtle: 'cubic-bezier(0.22, 1, 0.36, 1)',
