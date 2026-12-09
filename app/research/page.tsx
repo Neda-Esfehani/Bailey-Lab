@@ -48,9 +48,7 @@ export default function ResearchPage() {
           className="scroll-mt-24"
         >
           <div
-            className={`grid items-start gap-10 lg:grid-cols-12 lg:gap-16 ${
-              index % 2 === 1 ? 'lg:[&>*:first-child]:order-2' : ''
-            }`}
+            className="grid items-center gap-10 lg:grid-cols-12 lg:gap-16"
           >
             <div className="lg:col-span-6">
               <Placeholder
@@ -103,14 +101,6 @@ export default function ResearchPage() {
                 </div>
               ) : null}
 
-              {/* Space reserved for future project listings under each theme. */}
-              <div className="mt-10 rounded-card border border-dashed border-line-strong p-6">
-                <h3 className="text-sm font-semibold text-ink">Projects</h3>
-                <p className="mt-2 text-sm leading-relaxed text-ink-muted">
-                  [Project summaries to be added.] Individual projects, datasets and
-                  software released under this theme can be listed here.
-                </p>
-              </div>
             </div>
           </div>
         </Section>
