@@ -48,7 +48,7 @@ export function PublicationItem({ publication }: { publication: Publication }) {
             target="_blank"
             rel="noopener noreferrer"
             tabIndex={-1}
-            aria-hidden={isFigure ? undefined : true}
+            aria-hidden={isFigure || publication.imageAlt ? undefined : true}
             className={`block aspect-[4/3] overflow-hidden rounded-lg border border-line ${
               isFigure ? "bg-white" : "bg-ink"
             }`}
@@ -56,7 +56,7 @@ export function PublicationItem({ publication }: { publication: Publication }) {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={withBasePath(publication.image)}
-              alt={isFigure ? `Figure from “${publication.title}”` : ""}
+              alt={publication.imageAlt ?? (isFigure ? `Figure from “${publication.title}”` : "")}
               loading="lazy"
               className={`h-full w-full transition-transform duration-300 group-hover:scale-[1.03] ${
                 isFigure ? "object-contain p-1" : "object-cover"

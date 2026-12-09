@@ -28,6 +28,8 @@ export type Publication = {
   featured?: boolean;
   /** Small picture shown in front of the paper on the Publications page (path in /public). */
   image?: string;
+  /** Short description of `image` for screen readers. */
+  imageAlt?: string;
   /**
    * Set when `image` is a figure from the paper itself: the credit line shown under it,
    * e.g. 'Figure 1, CC BY 4.0'. Only use figures from papers whose licence allows reuse.
@@ -40,6 +42,8 @@ export const publications: Publication[] = [
   {
     id: 'pub-2026-tf-footprints',
     image: '/images/publications/pub-2026-tf-footprints.jpg',
+    imageAlt:
+      'Diagram: a transcription factor bound in a nucleosome-free region next to a non-coding variant, with sequencing, 3D chromatin and footprint data converging on it',
     title:
       'In the footsteps of transcription factors: interpreting non-coding variation for disease diagnosis and patient stratification',
     authors:
@@ -54,6 +58,8 @@ export const publications: Publication[] = [
   {
     id: 'pub-2026-histrader',
     image: '/images/publications/pub-2026-histrader.jpg',
+    imageAlt:
+      'Diagram: a broad histone-mark peak with a central dip, narrowed to the nucleosome-free region where a transcription factor binds',
     title:
       'HisTrader identifies nucleosome-free regions within ChIP-based profiling of histone post-translational modifications',
     authors:
@@ -67,6 +73,8 @@ export const publications: Publication[] = [
   {
     id: 'pub-2024-uxs1',
     image: '/images/publications/pub-2024-uxs1.jpg',
+    imageAlt:
+      'Diagram: many candidate risk variants narrowed to one promoter variant of UXS1 that creates a transcription factor binding site and raises expression',
     title:
       'HiChIP-Based Epigenomic Footprinting Identifies a Promoter Variant of UXS1 That Confers Genetic Susceptibility to Gastroesophageal Cancer',
     authors:
@@ -80,6 +88,8 @@ export const publications: Publication[] = [
   {
     id: 'pub-2024-enhancer-duplications',
     image: '/images/publications/pub-2024-enhancer-duplications.jpg',
+    imageAlt:
+      'Diagram: a tandemly duplicated enhancer cluster loops over two genes to activate NET1',
     title: 'Chromatin interaction maps identify oncogenic targets of enhancer duplications in cancer',
     authors: 'Song Y, Li F, Wang S, Wang Y, Lai C, Chen L, Jiang N, Li J, Chen X, **Bailey SD**, Zhang X',
     journal: 'Genome Research',
@@ -90,6 +100,8 @@ export const publications: Publication[] = [
   {
     id: 'pub-2021-sox2-enhancer',
     image: '/images/publications/pub-2021-sox2-enhancer.jpg',
+    imageAlt:
+      'Diagram: amplified copies of SOX2 and its enhancer e1, with e1 looping to drive SOX2 expression',
     title:
       'A predominant enhancer co-amplified with the SOX2 oncogene is necessary and sufficient for its expression in squamous cancer',
     authors: 'Liu Y, Wu Z, Zhou J, Ramadurai DKA, Mortenson KL, … Bass AJ, **Bailey SD**, Zhang X',
@@ -101,6 +113,8 @@ export const publications: Publication[] = [
   {
     id: 'pub-2020-klf5-looping',
     image: '/images/publications/pub-2020-klf5-looping.jpg',
+    imageAlt:
+      'Diagram: several distal KLF5-bound elements converge through chromatin loops on a single target gene',
     title: 'Chromatin Looping Shapes KLF5-Dependent Transcriptional Programs in Human Epithelial Cancers',
     authors: 'Liu Y, Guo B, Aguilera-Jimenez E, Chu VS, Zhou J, … Choi PS, **Bailey SD**, Zhang X',
     journal: 'Cancer Research',
@@ -111,6 +125,8 @@ export const publications: Publication[] = [
   {
     id: 'pub-2016-esr1',
     image: '/images/publications/pub-2016-esr1.jpg',
+    imageAlt:
+      'Diagram: somatic mutations and an inherited variant across a set of regulatory elements converge to increase ESR1 expression',
     title:
       'Noncoding somatic and inherited single-nucleotide variants converge to promote ESR1 expression in breast cancer',
     authors: '**Bailey SD**, Desai K, Kron KJ, Mazrooei P, Sinnott-Armstrong NA, … Sallari RC, Lupien M',
@@ -122,6 +138,8 @@ export const publications: Publication[] = [
   {
     id: 'pub-2015-znf143',
     image: '/images/publications/pub-2015-znf143.jpg',
+    imageAlt:
+      'Diagram: ZNF143 bound at a gene promoter, anchoring a chromatin loop to a distal regulatory element',
     title: 'ZNF143 provides sequence specificity to secure chromatin interactions at gene promoters',
     authors: '**Bailey SD**, Zhang X, Desai K, Aid M, Corradin O, … Haibe-Kains B, Lupien M',
     journal: 'Nature Communications',
@@ -132,6 +150,8 @@ export const publications: Publication[] = [
   {
     id: 'pub-2015-abc',
     image: '/images/publications/pub-2015-abc.jpg',
+    imageAlt:
+      'Diagram: at a heterozygous variant, a transcription factor binds one allele, giving many more ChIP-seq reads for that allele',
     title:
       'ABC: a tool to identify SNVs causing allele-specific transcription factor binding from ChIP-Seq experiments',
     authors: '**Bailey SD**, Virtanen C, Haibe-Kains B, Lupien M',
