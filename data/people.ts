@@ -104,7 +104,7 @@ export const people: Person[] = [
   {
     id: 'grad-2',
     name: 'Kyle H. White',
-    role: 'PhD Student',
+    role: 'PhD Candidate',
     group: 'graduate',
     photo: '/images/people/kyle.jpg',
     bio: 'Catch me on a mountain or lake.',

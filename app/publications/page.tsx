@@ -20,7 +20,7 @@ export default function PublicationsPage() {
       <PageHero
         eyebrow="Publications"
         title="Publications"
-        description="[Introductory paragraph to be added.] A complete list of the lab’s peer-reviewed publications and preprints, organised by year."
+        description="Selected papers led by Dr. Bailey and the lab, organised by year. The full list is on Google Scholar."
         backgroundImage="/images/research/publication-header.png"
       />
 
@@ -63,7 +63,7 @@ export default function PublicationsPage() {
             >
               <h2
                 id={`year-${year}-heading`}
-                className="border-b-2 border-ink pb-3 font-display text-2xl font-bold tracking-[-0.01em]"
+                className="border-b-2 border-accent-300 pb-3 font-display text-2xl font-bold tracking-[-0.01em]"
               >
                 {year}
               </h2>
@@ -75,10 +75,6 @@ export default function PublicationsPage() {
             </section>
           ))}
 
-          <p className="mt-6 rounded-card border border-dashed border-line-strong p-5 text-sm leading-relaxed text-ink-muted">
-            All entries above are placeholder records. Replace them in{' '}
-            <code className="rounded bg-canvas px-1.5 py-0.5">data/publications.ts</code>.
-          </p>
         </div>
       </Section>
     </>

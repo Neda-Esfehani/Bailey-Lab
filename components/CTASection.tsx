@@ -15,11 +15,11 @@ export function CTASection({
   actions: Action[];
 }) {
   return (
-    <section className="bg-ink text-white">
+    <section className="bg-abyss text-white">
       <div className="container-page py-20 sm:py-24">
         <div className="max-w-3xl">
           {eyebrow ? (
-            <p className="mb-4 text-xs font-semibold uppercase tracking-[0.18em] text-accent-300">
+            <p className="mb-4 text-xs font-semibold uppercase tracking-[0.18em] text-accent-600">
               {eyebrow}
             </p>
           ) : null}

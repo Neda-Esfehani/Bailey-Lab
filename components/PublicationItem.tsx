@@ -105,7 +105,7 @@ export function PublicationPreview({ publication }: { publication: Publication }
             publication.title
           )}
         </h3>
-        <p className="mt-1.5 text-sm text-ink-muted">{publication.authors}</p>
+        <p className="mt-1.5 text-sm text-ink-muted">{renderAuthors(publication.authors)}</p>
         <p className="mt-1 text-sm text-ink-soft">{publication.journal}</p>
       </div>
     </article>

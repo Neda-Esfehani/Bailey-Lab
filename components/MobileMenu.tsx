@@ -90,7 +90,7 @@ export function MobileMenu({
           <Link
             href={contactNavItem.href}
             onClick={onClose}
-            className="block rounded-full bg-accent-600 px-6 py-3 text-center text-sm font-semibold text-white transition-colors duration-200 hover:bg-accent-700"
+            className="block rounded-full bg-accent-600 px-6 py-3 text-center text-sm font-semibold text-abyss transition-colors duration-200 hover:bg-accent-700"
           >
             {contactNavItem.label} the {site.name}
           </Link>

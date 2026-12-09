@@ -8,7 +8,7 @@ const buttonBase =
 
 const buttonVariants: Record<ButtonVariant, string> = {
   primary:
-    'bg-accent-600 text-white hover:bg-accent-700 active:bg-accent-800 shadow-sm hover:shadow-md',
+    'bg-accent-600 text-abyss hover:bg-accent-700 active:bg-accent-800 shadow-sm hover:shadow-md',
   secondary:
     'border border-line-strong bg-paper text-ink hover:border-accent-600 hover:text-accent-700',
   ghost: 'text-ink hover:text-accent-700',
@@ -105,7 +105,7 @@ export function Section({
   const tones = {
     paper: 'bg-paper',
     canvas: 'bg-canvas',
-    ink: 'bg-ink text-white',
+    ink: 'bg-abyss text-white',
   } as const;
 
   return (
