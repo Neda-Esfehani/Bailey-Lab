@@ -24,6 +24,9 @@ export default function HomePage() {
         eyebrow={`${site.institution.instituteShort} · ${site.institution.university}`}
         title={site.name}
         tagline={site.tagline}
+        image="/images/people/BaileyLab-hero.jpg"
+        imageAlt="Members of the Bailey Lab at the ASHG 2026 Annual Meeting in Montréal"
+        imageRatio="wide"
         description="Dr. Swneke Bailey’s lab combines genomics, epigenomics and bioinformatics to uncover how regulatory changes drive esophageal cancer, metastasis and treatment resistance."
         actions={[
           { label: 'Explore Our Research', href: '/research' },
