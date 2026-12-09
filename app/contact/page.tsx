@@ -33,7 +33,7 @@ export default function ContactPage() {
       <PageHero
         eyebrow="Contact"
         title="Get in touch"
-        description="[Introductory paragraph to be added.] Enquiries about research, collaborations, media and trainee positions are all welcome."
+        description="Enquiries about research, collaborations, media and trainee positions are all welcome."
       />
 
       <Section>

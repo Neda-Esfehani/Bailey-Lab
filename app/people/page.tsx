@@ -21,7 +21,6 @@ export default function PeoplePage() {
       <PageHero
         eyebrow="People"
         title="Our team"
-        description="[Introductory paragraph to be added.] This paragraph will introduce the people who make up the Bailey Lab and the training environment they work in."
         backgroundImage="/images/research/people_header.png"
       />
 
@@ -70,7 +69,7 @@ export default function PeoplePage() {
       <CTASection
         eyebrow="Join us"
         title="Become part of the team"
-        description="[Short recruitment message to be added.] The lab welcomes enquiries from prospective trainees at every stage."
+        description="The lab welcomes enquiries from prospective trainees at every stage."
         actions={[
           { label: 'View Opportunities', href: '/join' },
           { label: 'Contact Us', href: '/contact', variant: 'secondary' },
