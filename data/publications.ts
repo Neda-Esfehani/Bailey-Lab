@@ -66,6 +66,7 @@ export const publications: Publication[] = [
   },
   {
     id: 'pub-2024-uxs1',
+    image: '/images/publications/pub-2024-uxs1.jpg',
     title:
       'HiChIP-Based Epigenomic Footprinting Identifies a Promoter Variant of UXS1 That Confers Genetic Susceptibility to Gastroesophageal Cancer',
     authors:
@@ -78,6 +79,7 @@ export const publications: Publication[] = [
   },
   {
     id: 'pub-2024-enhancer-duplications',
+    image: '/images/publications/pub-2024-enhancer-duplications.jpg',
     title: 'Chromatin interaction maps identify oncogenic targets of enhancer duplications in cancer',
     authors: 'Song Y, Li F, Wang S, Wang Y, Lai C, Chen L, Jiang N, Li J, Chen X, **Bailey SD**, Zhang X',
     journal: 'Genome Research',
@@ -87,6 +89,7 @@ export const publications: Publication[] = [
   },
   {
     id: 'pub-2021-sox2-enhancer',
+    image: '/images/publications/pub-2021-sox2-enhancer.jpg',
     title:
       'A predominant enhancer co-amplified with the SOX2 oncogene is necessary and sufficient for its expression in squamous cancer',
     authors: 'Liu Y, Wu Z, Zhou J, Ramadurai DKA, Mortenson KL, … Bass AJ, **Bailey SD**, Zhang X',
