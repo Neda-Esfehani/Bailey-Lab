@@ -16,6 +16,7 @@ export function Hero({
   actions = [],
   image,
   imageAlt,
+  imageRatio = 'photo',
 }: {
   eyebrow?: string;
   title: string;
@@ -24,6 +25,7 @@ export function Hero({
   actions?: HeroAction[];
   image?: string;
   imageAlt?: string;
+  imageRatio?: 'square' | 'photo' | 'wide' | 'panorama';
 }) {
   return (
     <section className="hero-shell relative overflow-hidden border-b border-line bg-paper">
@@ -81,7 +83,7 @@ export function Hero({
               src={image}
               alt={imageAlt}
               label="[Scientific image]"
-              ratio="photo"
+              ratio={imageRatio}
               priority
               className="shadow-card"
             />
