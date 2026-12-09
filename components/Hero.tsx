@@ -17,6 +17,7 @@ export function Hero({
   image,
   imageAlt,
   imageRatio = 'photo',
+  backgroundImage,
 }: {
   eyebrow?: string;
   title: string;
@@ -26,9 +27,24 @@ export function Hero({
   image?: string;
   imageAlt?: string;
   imageRatio?: 'square' | 'photo' | 'wide' | 'panorama';
+  /** Decorative full-bleed artwork behind the hero (kept dark on the text side). */
+  backgroundImage?: string;
 }) {
   return (
     <section className="hero-shell relative overflow-hidden border-b border-line bg-paper">
+      {backgroundImage ? (
+        <>
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 -z-10 bg-cover bg-[position:70%_center] lg:bg-right"
+            style={{ backgroundImage: `url(${withBasePath(backgroundImage)})` }}
+          />
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 -z-10 bg-gradient-to-r from-abyss/90 via-abyss/75 to-abyss/45 lg:from-abyss/70 lg:via-transparent lg:to-transparent"
+          />
+        </>
+      ) : null}
       {/* Very subtle grid wash — keeps the hero from feeling empty without decoration. */}
       <div
         aria-hidden="true"
@@ -43,7 +59,7 @@ export function Hero({
       />
 
       {/* Without a photo, an animated network of nodes fills the right-hand side. */}
-      {!image ? (
+      {!image && !backgroundImage ? (
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 hidden md:block">
           <div className="hero-constellation" />
           <span className="hero-node hero-node-a" />
