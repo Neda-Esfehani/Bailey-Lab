@@ -41,7 +41,7 @@ export type Publication = {
 export const publications: Publication[] = [
   {
     id: 'pub-2026-tf-footprints',
-    image: '/images/publications/pub-2026-tf-footprints.jpg',
+    image: '/images/publications/pub-2026-tf-footprints-summary.jpg',
     imageAlt:
       'Diagram: a transcription factor bound in a nucleosome-free region next to a non-coding variant, with sequencing, 3D chromatin and footprint data converging on it',
     title:
@@ -57,7 +57,7 @@ export const publications: Publication[] = [
   },
   {
     id: 'pub-2026-histrader',
-    image: '/images/publications/pub-2026-histrader.jpg',
+    image: '/images/publications/pub-2026-histrader-summary.jpg',
     imageAlt:
       'Diagram: a broad histone-mark peak with a central dip, narrowed to the nucleosome-free region where a transcription factor binds',
     title:
@@ -72,7 +72,7 @@ export const publications: Publication[] = [
   },
   {
     id: 'pub-2024-uxs1',
-    image: '/images/publications/pub-2024-uxs1.jpg',
+    image: '/images/publications/pub-2024-uxs1-summary.jpg',
     imageAlt:
       'Diagram: many candidate risk variants narrowed to one promoter variant of UXS1 that creates a transcription factor binding site and raises expression',
     title:
@@ -87,7 +87,7 @@ export const publications: Publication[] = [
   },
   {
     id: 'pub-2024-enhancer-duplications',
-    image: '/images/publications/pub-2024-enhancer-duplications.jpg',
+    image: '/images/publications/pub-2024-enhancer-duplications-summary.jpg',
     imageAlt:
       'Diagram: a tandemly duplicated enhancer cluster loops over two genes to activate NET1',
     title: 'Chromatin interaction maps identify oncogenic targets of enhancer duplications in cancer',
@@ -99,7 +99,7 @@ export const publications: Publication[] = [
   },
   {
     id: 'pub-2021-sox2-enhancer',
-    image: '/images/publications/pub-2021-sox2-enhancer.jpg',
+    image: '/images/publications/pub-2021-sox2-enhancer-summary.jpg',
     imageAlt:
       'Diagram: amplified copies of SOX2 and its enhancer e1, with e1 looping to drive SOX2 expression',
     title:
@@ -112,7 +112,7 @@ export const publications: Publication[] = [
   },
   {
     id: 'pub-2020-klf5-looping',
-    image: '/images/publications/pub-2020-klf5-looping.jpg',
+    image: '/images/publications/pub-2020-klf5-looping-summary.jpg',
     imageAlt:
       'Diagram: several distal KLF5-bound elements converge through chromatin loops on a single target gene',
     title: 'Chromatin Looping Shapes KLF5-Dependent Transcriptional Programs in Human Epithelial Cancers',
@@ -124,7 +124,7 @@ export const publications: Publication[] = [
   },
   {
     id: 'pub-2016-esr1',
-    image: '/images/publications/pub-2016-esr1.jpg',
+    image: '/images/publications/pub-2016-esr1-summary.jpg',
     imageAlt:
       'Diagram: somatic mutations and an inherited variant across a set of regulatory elements converge to increase ESR1 expression',
     title:
@@ -137,7 +137,7 @@ export const publications: Publication[] = [
   },
   {
     id: 'pub-2015-znf143',
-    image: '/images/publications/pub-2015-znf143.jpg',
+    image: '/images/publications/pub-2015-znf143-summary.jpg',
     imageAlt:
       'Diagram: ZNF143 bound at a gene promoter, anchoring a chromatin loop to a distal regulatory element',
     title: 'ZNF143 provides sequence specificity to secure chromatin interactions at gene promoters',
@@ -149,7 +149,7 @@ export const publications: Publication[] = [
   },
   {
     id: 'pub-2015-abc',
-    image: '/images/publications/pub-2015-abc.jpg',
+    image: '/images/publications/pub-2015-abc-summary.jpg',
     imageAlt:
       'Diagram: at a heterozygous variant, a transcription factor binds one allele, giving many more ChIP-seq reads for that allele',
     title:
