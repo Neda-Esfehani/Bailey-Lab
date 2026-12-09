@@ -60,12 +60,9 @@ export default function ResearchPage() {
             </div>
 
             <div className="lg:col-span-6">
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent-600">
-                {theme.category}
-              </p>
               <h2
                 id={`${theme.id}-heading`}
-                className="mt-4 text-3xl font-semibold leading-[1.12] tracking-[-0.02em] sm:text-4xl"
+                className="text-3xl font-semibold leading-[1.12] tracking-[-0.02em] sm:text-4xl"
               >
                 {theme.title}
               </h2>
